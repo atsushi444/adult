@@ -44,7 +44,7 @@ def parse_m3u(content: str):
 def is_alive(url: str) -> bool:
     # 跳过这些域名，直接视为存活
     SKIP_DOMAINS = [
-        "https://t33.cdn2020.com"
+        "https://t33.cdn2020.com",
         "https://bf4.qrtuv.com",
     ]
 
