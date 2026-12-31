@@ -7,5 +7,6 @@ https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/vod/list4.m3u
 https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/vod/list4.2.m3u
 https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/vod/list4.4.m3u
 https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/vod/list4.5.m3u
+https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/vod/list8.m3u
 https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/vod/list5.m3u
 https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/vod/list10.m3u
